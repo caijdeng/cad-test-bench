@@ -1,0 +1,14 @@
+{
+  "heat_only": {
+    "case": "tstress_heat",
+    "max_disp_mm": 0.022275445732357055,
+    "max_vonmises_MPa": 64.77084882167826,
+    "safety_factor_S235": 3.6281753948752864
+  },
+  "heat_plus_load": {
+    "case": "tstress_both",
+    "max_disp_mm": 0.0304798783588452,
+    "max_vonmises_MPa": 58.64617765636819,
+    "safety_factor_S235": 4.007081269251009
+  }
+}

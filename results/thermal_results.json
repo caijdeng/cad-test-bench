@@ -1,0 +1,9 @@
+{
+  "radiant_flux_W_m2": 9106.620644,
+  "heater_K": 800.0,
+  "ambient_K": 300.0,
+  "emissivity": 0.8,
+  "view_factor": 0.5,
+  "T_min_K": 300.0,
+  "T_max_K": 342.753
+}

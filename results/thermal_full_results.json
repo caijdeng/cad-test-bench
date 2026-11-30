@@ -1,0 +1,6 @@
+{
+  "model": "full radiation: heater 800K->wall (eps*F=0.40), room 300K, eps=0.8, convection 10 W/m2K",
+  "T_min_K": 300.0,
+  "T_max_K": 338.693,
+  "nodes": 11181
+}

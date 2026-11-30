@@ -1,0 +1,8 @@
+out/
+__pycache__/
+*.FCStd
+*.frd
+*.dat
+*.12d
+*.cvg
+*.sta

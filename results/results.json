@@ -1,0 +1,9 @@
+{
+  "static": {
+    "max_vonmises_MPa": 22.469341817875375,
+    "max_disp_mm": 0.01916792221559113,
+    "load_N": 540,
+    "yield_MPa_S235": 235,
+    "safety_factor": 10.45869531492226
+  }
+}
